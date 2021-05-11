@@ -1,1 +1,4 @@
-what will be done in day 4
+On the Fourth day.
+
+- Dark theme implementation.
+- Write the tests.
